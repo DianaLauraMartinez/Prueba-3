@@ -17,7 +17,7 @@ import Navbar from '@/components/Navbar.vue'
 import EditableTable from '@/components/EditableTable.vue'
 
 export default {
-  name: 'Vista2',
+  name: 'VistaTwo',
   components: { Navbar, EditableTable }
 }
 </script>

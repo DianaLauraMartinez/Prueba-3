@@ -2,29 +2,29 @@
   <ul>
     <li><router-link to="/vista1">Inicio</router-link></li>
     <li><router-link to="/vista2">Venta</router-link></li>
-    <li><a href="#">Ventas</a></li>
-    <li><a href="#">Contactos</a></li>
+    <li><router-link to="/sale">inventario</router-link></li>
+    <li><router-link to="/contact">Contactos</router-link></li>
     <li><a href="#">Otros</a></li>
   </ul>
 </template>
 
 <script>
 export default {
-  name: "Navbar"
+  name: "NavBar"
 };
 </script>
 
 <style>
 ul {
   list-style-type: none;
-  margin: 0;           
+  margin: 0;
   padding: 0;
   overflow: hidden;
   background-color: #333333;
   position: fixed;     /* 👈 Fijo arriba */
-  top: 0;              
-  width: 100%;         
-  z-index: 1000;       
+  top: 0;
+  width: 100%;
+  z-index: 1000;
 }
 
 ul li {

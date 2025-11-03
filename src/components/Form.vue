@@ -1,4 +1,10 @@
 <template>
+  <HEAD>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=account_circle" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Grid+Single:wght@100..900&display=swap" rel="stylesheet">
+  </HEAD>
   <div class="card-container">
     <div class="login-card">
       <form @submit.prevent="handleSubmit">
@@ -7,7 +13,7 @@
         </div>
 
         <div class="container">
-          <label for="email"><b>Email</b></label>
+          <label for="email" class="bebas-neue-regular"><b>Email</b></label>
           <input
             type="text"
             v-model="email"
@@ -16,7 +22,7 @@
             required
           >
 
-          <label for="psw"><b>Password</b></label>
+          <label for="psw" class="bebas-neue-regular"><b>Password</b></label>
           <input
             type="password"
             v-model="password"
@@ -105,6 +111,7 @@ export default {
   align-items: center;
   min-height: 400px;
   padding: 20px;
+  margin-top: 50px;
 }
 
 .login-card {
@@ -262,5 +269,11 @@ span.psw {
   .cancelbtn {
     width: 100%;
   }
+}
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
 }
 </style>

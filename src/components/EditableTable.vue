@@ -1,9 +1,9 @@
 <template>
   <div class="table-container">
-    <h2>{{ title }}</h2>
+    <h2 >{{ title }}</h2>
     <button @click="openModal()" class="btn-agregar">Agregar</button>
 
-    <table>
+    <table style="margin-top: 5px;">
       <thead>
         <tr>
           <th v-for="(col, i) in columns" :key="i">{{ col.label }}</th>
@@ -23,7 +23,7 @@
     </table>
 
     <!-- Modal reutilizable -->
-    <ModalForm 
+    <ModalForm
       :show="showModal"
       :data="selectedData"
       :fields="columns"
@@ -78,6 +78,11 @@ export default {
 </script>
 
 <style scoped>
+h2{
+  margin-bottom: 20px;
+  color: #fff;
+}
+
 .table-container {
   margin: 80px auto;
   width: 80%;
@@ -100,6 +105,9 @@ th {
   background-color: #04AA6D;
   color: white;
 }
+td  {
+  background-color: #fff;
+}
 
 .btn-agregar, .btn-editar, .btn-eliminar {
   border: none;
@@ -111,6 +119,11 @@ th {
 .btn-agregar {
   background-color: #04AA6D;
   color: white;
+  margin-bottom: 20px;
+}
+.btn-agregar:hover{
+  background-color: #025436;
+  transition: 0.6s;
 }
 
 .btn-editar {
